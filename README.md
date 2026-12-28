@@ -4,6 +4,10 @@
 
 **Demo video:** [Watch the video](demo.mp4)
 
+## Short note
+
+The Listening Plant is an interactive installation. It listens to the sounds in a room and shows a mood on paper leaves: calm, happy, stress or sad. When the soil is dry, it says "I'm thirsty…". I used Python and Google's YAMNet model to sort the sound, TouchDesigner to make the visuals, and a projector put the light on the leaves. A soil sensor and a Seeed XIAO board check the water. Next, I want to use real buttons, not keyboard to play the sounds. I also want to make a bigger version for a gallery or public space.
+
 ## What I made
 
 The Listening Plant is an interactive installation. A microphone listens to the room. A Python program uses Google's YAMNet sound model to sort the sound into four moods. Then TouchDesigner projects a different light effect onto hand-made paper leaves.
